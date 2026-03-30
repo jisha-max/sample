@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <style>
+        *{
+            padding:0;
+            margin:0;
+            box-sizing: border-box;
+            text-decoration: none;
+        }
+        :root{
+            --first-bg-color:#191f36;
+            --second-bg-color:#262b40;
+            --text-color:#fff;
+            --btn-color:#59b2f4;
+        }
+        .header{
+            display:flex;
+            justify-content: space-between;
+            min-width:100vw;
+            background-color: var(--first-bg-color);
+            padding:1rem 9%;
+            border:2px solid white;
+            position:fixed;
+        }
+        .header a{
+            color:var(--text-color);
+        }
+        .navbar{
+            display:flex;
+            justify-content: space-around;
+            width:45%;
+        }
+        .logo{
+            font-weight: 700;
+            font-size: 1.6rem;
+        }
+        .navbar a{
+             font-weight: 800;
+             font-size: 1rem;
+        }
+        .home{
+            display:flex;
+            justify-content: space-around;
+            min-height: 100vh;
+            padding:8rem 10% 4rem;
+            background-color: var(--second-bg-color);
+            color:var(--text-color);
+        }
+        .home-img img{
+            width:20vw;
+            height:45vh;
+            border-radius: 50%;
+            animation:Floatimage 2s ease-in-out 2s infinite;
+        }
+        @keyframes Floatimage {
+            0%{
+                transform: translateY(0);
+            }
+            50%{
+                transform: translateY(2rem);
+            }
+            
+        }
+        .home-content h2 span{
+            color:var(--btn-color);
+        }
+        .home-content h2{
+            font-weight: 800;
+            font-size: 2.2rem;
+        }
+        .home-content h1{
+            font-weight: 700;
+            font-size: 3rem;
+        }
+        .home-content p{
+            font-weight: 500;
+            margin-bottom: 1.5rem;
+        }
+        .social{
+            display:flex;
+            gap:2rem;
+        }
+        .social a{
+            border:0.2rem solid var(--btn-color);
+            border-radius: 50%;
+            padding:0.7rem;
+            color:var(--btn-color);
+            margin-bottom: 2rem;
+            height:3rem;
+            
+        }
+        .social a:hover{
+            background-color: var(--btn-color);
+            color:var(--second-bg-color);
+            box-shadow: 0 0 1rem var(--btn-color);
+        }
+        .btn{
+            background-color: var(--btn-color);
+            padding:0.7rem 2rem;
+            border-radius: 4rem;
+            font-weight: 600;
+            box-shadow: 0 0 2rem var(--btn-color);
+        }
+        .btn:hover{
+            box-shadow: none;
+        }
+
+    </style>
+</head>
+<body>
+     <header class="header">
+        <a href="" class="logo">Portfolio</a>
+        <nav class="navbar">
+            <a href="">home</a>
+            <a href="">about</a>
+            <a href="">services</a>
+            <a href="">skills</a>
+            <a href="">contact</a>
+
+        </nav>
+
+     </header>
+     <section class="home">
+        <div class="home-content">
+            <h2>hi myself</h2>
+            <h1>veera kuruba</h1>
+            <h2>And<span>i am a frontend developer</span></h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Praesentium magnam veritatis et asperiores vitae qui consectetur distinctio! Cum similique dicta error illo, quis nihil, ea deleniti voluptates voluptate obcaecati sapiente?</p>
+            <div class="social">
+        <a href="">
+            <i class="fa-brands fa-facebook"></i>
+        </a>
+        <a href="">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="">
+            <i class="fa-brands fa-x-twitter"></i>
+        </a>
+        <a href="">
+            <i class="fa-brands fa-linkedin"></i>
+        </a>
+        </div>
+        <a href="" class="btn">Download CV</a>
+        </div>
+        <div class="home-img">
+         <img src="C:\Users\matta\OneDrive\Desktop\frontend2\image-1.jpg" alt="">   
+        </div>
+
+    </section>
+</body>
+</html>
